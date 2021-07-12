@@ -14,7 +14,7 @@ Welcome to the ProductManagerCaseStudy wiki!
 # Project Research Sources: 
 * [CryptoCompare.com - Exchange Benchmark Report](https://data.cryptocompare.com/reports/exchange-benchmark-february-2021)
 * [Datareportal.com - Digital 2021 Global Overview ](https://datareportal.com/)
-* [MetaSwap - Audit](https://consensys.net/diligence/)
+* [MetaSwap - Benefits of ConsenSys Diligence Audit](https://consensys.net/diligence/)
 * [Statista.com - DeFi locked value](https://www.statista.com/statistics/1237821/defi-market-size-value-crypto-locked-usd/)
 * [Statista.com - Global Cryptocurrency Ownership](https://www.statista.com/statistics/1202468/global-cryptocurrency-ownership/)
 * [Finder.com - How many People Own Crypto](https://www.finder.com/how-many-people-own-cryptocurrency)
