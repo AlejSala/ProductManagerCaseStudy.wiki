@@ -26,7 +26,7 @@ Welcome to the ProductManagerCaseStudy wiki!
 * [MetaMask - digital wallet and web3 search](https://medium.com/metamask/discover-blockchain-apps-with-metamask-mobile-b0fb090425f7)
 * [Cointelegraph - Cryptocurrency User Adoption](https://cointelegraph.com/news/to-accelerate-cryptocurrency-adoption-we-must-first-improve-user-experience)
 * [Medium - suggested to read based on "privacy" and "how-to-earn crypto"](https://medium.com/pcmag-access/how-to-earn-and-use-cryptocurrency-with-the-brave-browser-835aa94ec6d)
-* [TripleA ](https://triple-a.io/crypto-ownership/)
+* [TripleA - Estimated Worldwide Crypto Ownership](https://triple-a.io/crypto-ownership/)
 
 # Product Strategy
 * [Kraken.com](https://www.kraken.com/careers)
