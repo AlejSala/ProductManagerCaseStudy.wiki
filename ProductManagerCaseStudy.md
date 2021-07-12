@@ -24,6 +24,7 @@ Welcome to the ProductManagerCaseStudy wiki!
 * [MetaMask - digital wallet and web3 search](https://medium.com/metamask/discover-blockchain-apps-with-metamask-mobile-b0fb090425f7)
 
 # Product Strategy
-* Mural.co
-* Figma.com
-* Notion.com 
+* [Kraken.com](https://www.kraken.com/careers)
+* [Mural.co](Mural.co)
+* [Figma.com](Figma.com)
+* [Notion.com ](Notion.com )
