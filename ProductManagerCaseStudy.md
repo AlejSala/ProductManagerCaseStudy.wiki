@@ -23,6 +23,7 @@ Welcome to the ProductManagerCaseStudy wiki!
 * [Business Insider - Best Crypto Exchanges](https://www.businessinsider.com/personal-finance/best-crypto-bitcoin-exchanges)
 * [CNBC - Kraken launches app in USA](https://www.cnbc.com/2021/06/02/kraken-launched-mobile-app-in-us-for-bitcoin-and-ethereum-purchases.html)
 * [MetaMask - digital wallet and web3 search](https://medium.com/metamask/discover-blockchain-apps-with-metamask-mobile-b0fb090425f7)
+* [Cointelegraph - Cryptocurrency User Adoption](https://cointelegraph.com/news/to-accelerate-cryptocurrency-adoption-we-must-first-improve-user-experience)
 
 # Product Strategy
 * [Kraken.com](https://www.kraken.com/careers)
