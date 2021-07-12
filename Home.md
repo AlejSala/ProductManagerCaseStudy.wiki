@@ -1,17 +1,17 @@
 Welcome to the ProductManagerCaseStudy wiki!
 
-Tech References: 
+# Tech References: 
 [MetaSwap - GitHub](https://github.com/web3masons/MetaSwap)
 [MetaSwap - ConsenSys Diligence Audit Details](https://consensys.net/diligence/audits/2020/08/metaswap/)
 [MetaSwap - Reddit](https://www.reddit.com/r/Metamask/comments/jdzyc7/public_metamask_swap_api_or_open_source_code_of/)
 [DeFi - cross chain protocol specs for reference](https://0x.org/docs/guides/v3-specification#exchange)
 
-UX IU Tools:
-[UXPin - GitHUb](https://github.com/UXPin/uxpin-merge-tools)
+# UX IU Tools:
+* [UXPin - GitHUb](https://github.com/UXPin/uxpin-merge-tools)
 [UXPin - Integrates with Git, React, Storybook and Sketch](https://www.uxpin.com/studio/changelog/whats-new-in-february/)
 
 
-Project Research Sources: 
+# Project Research Sources: 
 [CryptoCompare.com - Exchange Benchmark Report](https://data.cryptocompare.com/reports/exchange-benchmark-february-2021)
 [Datareportal.com - Digital 2021 Global Overview ](https://datareportal.com/)
 [MetaSwap - Audit](https://consensys.net/diligence/)
