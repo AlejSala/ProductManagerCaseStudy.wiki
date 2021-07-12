@@ -1,9 +1,24 @@
 Welcome to the ProductManagerCaseStudy wiki!
 
-References: 
+Tech References: 
 [MetaSwap - GitHub](https://github.com/web3masons/MetaSwap)
+[MetaSwap - ConsenSys Diligence Audit Details](https://consensys.net/diligence/audits/2020/08/metaswap/)
+[MetaSwap - Reddit](https://www.reddit.com/r/Metamask/comments/jdzyc7/public_metamask_swap_api_or_open_source_code_of/)
+[DeFi - cross chain protocol specs for reference](https://0x.org/docs/guides/v3-specification#exchange)
+
+UX IU Tools:
+[UXPin - GitHUb](https://github.com/UXPin/uxpin-merge-tools)
+[UXPin - Integrates with Git, React, Storybook and Sketch](https://www.uxpin.com/studio/changelog/whats-new-in-february/)
 
 
-
-
-Sources: 
+Project Research Sources: 
+[CryptoCompare.com - Exchange Benchmark Report](https://data.cryptocompare.com/reports/exchange-benchmark-february-2021)
+[Datareportal.com - Digital 2021 Global Overview ](https://datareportal.com/)
+[MetaSwap - Audit](https://consensys.net/diligence/)
+[Statista.com - DeFi locked value](https://www.statista.com/statistics/1237821/defi-market-size-value-crypto-locked-usd/)
+[Statista.com](https://www.statista.com/statistics/1202468/global-cryptocurrency-ownership/)
+[Finder.com](https://www.finder.com/how-many-people-own-cryptocurrency)
+[Finder.com - Cryptocurrency Arbitrage](https://www.finder.com/cryptocurrency-arbitrage)
+[Business Insider - Best Crypto Exchanges](https://www.businessinsider.com/personal-finance/best-crypto-bitcoin-exchanges)
+[CNBC - Kraken launches app in USA](https://www.cnbc.com/2021/06/02/kraken-launched-mobile-app-in-us-for-bitcoin-and-ethereum-purchases.html)
+[MetaMask - digital wallet and web3 search](https://medium.com/metamask/discover-blockchain-apps-with-metamask-mobile-b0fb090425f7)
